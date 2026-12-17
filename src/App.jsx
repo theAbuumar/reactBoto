@@ -7,6 +7,7 @@ const App = () => {
       <h1>Hello world</h1>
       <p>{cnt}</p>
       <button onClick={()=>setCnt(prev=>prev+1)}>++</button>
+      <p>pro max</p>
     </div>
   )
 }
