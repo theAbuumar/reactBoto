@@ -1,14 +1,9 @@
-import React, { useState } from 'react'
+import React from 'react'
 
 const App = () => {
   let [cnt,setCnt]=useState(0)
   return (
-    <div>
-      <h1>Hello world</h1>
-      <p>{cnt}</p>
-      <button onClick={()=>setCnt(prev=>prev+1)}>++</button>
-      <p>pro max</p>
-    </div>
+    <div>App</div>
   )
 }
 
